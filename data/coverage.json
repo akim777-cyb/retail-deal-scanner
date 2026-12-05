@@ -1,38 +1,47 @@
 {
+ "city:Chapel Hill, NC": {
+  "complete": true,
+  "date": "2026-12-04",
+  "main_cards_read": 17,
+  "pages_read": 1,
+  "skipped": 9,
+  "source": "https://www.crexi.com/properties/NC/Chapel_Hill_",
+  "total_shown": 26
+ },
  "city:Durham, NC": {
   "complete": true,
-  "date": "2026-11-21",
-  "main_cards_read": 30,
+  "date": "2026-12-04",
+  "main_cards_read": 24,
   "pages_read": 1,
-  "skipped": 0,
+  "skipped": 6,
   "source": "https://www.crexi.com/properties/NC/DURHAM/Retail",
   "total_shown": 30
  },
  "county:37063": {
   "complete": true,
-  "date": "2026-11-21",
-  "main_cards_read": 26,
+  "date": "2026-12-04",
+  "main_cards_read": 20,
   "pages_read": 1,
-  "skipped": 0,
+  "skipped": 6,
   "source": "https://www.crexi.com/properties/NC/Durham_County/Retail",
   "total_shown": 26
  },
  "county:37135": {
   "complete": true,
-  "date": "2026-11-21",
-  "main_cards_read": 42,
+  "date": "2026-12-04",
+  "main_cards_read": 22,
   "pages_read": 1,
-  "skipped": 0,
+  "skipped": 20,
   "source": "https://www.crexi.com/properties/NC/Orange_county",
   "total_shown": 42
  },
  "county:37145": {
   "complete": true,
-  "date": "2026-11-21",
-  "main_cards_read": 7,
+  "date": "2026-12-04",
+  "main_cards_read": 3,
   "pages_read": 1,
-  "skipped": 0,
+  "skipped": 4,
   "source": "https://www.crexi.com/properties/NC/Person_County",
-  "total_shown": null
+  "total_shown": 7
  }
 }
